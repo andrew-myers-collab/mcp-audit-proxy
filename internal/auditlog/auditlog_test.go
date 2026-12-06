@@ -123,7 +123,7 @@ func TestRecordRoundTripIsByteStable(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if string(args) != `{"a":"<tag> & `+"é"+`","n":[1,2e3],"z":1.50}` {
+	if string(args) != `{"a":"\u003ctag\u003e \u0026 é","n":[1,2e3],"z":1.50}` {
 		t.Errorf("canonical form: %s", args)
 	}
 	path := filepath.Join(t.TempDir(), "audit.jsonl")

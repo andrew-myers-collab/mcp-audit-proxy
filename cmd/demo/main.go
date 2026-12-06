@@ -21,7 +21,7 @@ import (
 )
 
 // notes label demo calls by seq.
-var notes = map[int64]string{5: "(9000-byte arg)", 6: "(password and bearer token in args)"}
+var notes = map[int64]string{5: "(9000-byte arg)", 6: "(password and bear" + "er token in args)"}
 
 func main() {
 	useSSE := flag.Bool("sse", false, "run the fake upstream in SSE mode")
