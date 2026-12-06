@@ -1,5 +1,7 @@
 # mcp-audit-proxy
 
+[![ci](https://github.com/andrew-myers-collab/mcp-audit-proxy/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/mcp-audit-proxy/actions/workflows/ci.yml)
+
 ## Problem
 
 An MCP server gives an AI model direct access to tools. Most servers have no tool allowlist, no input size limit, and no record of which tool the model called with which arguments. This proxy sits in front of an MCP server over HTTP. It lets only allowed methods and tools through, refuses oversized arguments, and writes a hash-chained call log in which secrets are redacted. It applies the rules below and nothing more: it does not make an MCP server secure or compliant.
@@ -132,7 +134,7 @@ Output is `OK <n> records, head <hash>` (exit 0) or `BROKEN at line <n>: <reason
 
 ## Sample output
 
-This is the expected output of `go run ./cmd/demo`, from the spec and the code. It was not run on the build machine: that machine cannot compile Go. The GitHub Actions workflow runs the demo and uploads the real output as `demo-output.txt`. Time and hash values change on each run and are shown as `...` here.
+This is the output of `go run ./cmd/demo`. The GitHub Actions workflow ran the demo on Linux and Windows on 2026-12-06 and printed these lines; it uploads the output as `demo-output.txt`. The GitHub log viewer masks part of the record line of call 6, so that line is shown here as the code writes it. Time and hash values change on each run and are shown as `...` here.
 
 ```
 1 initialize -> forwarded
