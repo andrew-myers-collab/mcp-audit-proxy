@@ -1,0 +1,6 @@
+{"listen":"127.0.0.1:8787","path":"/mcp","upstream":"http://127.0.0.1:9000/mcp","log":"audit.jsonl",
+ "allow_methods":["initialize","notifications/initialized","server/discover","ping","tools/list","tools/call"],
+ "allow_tools":["get_item","list_orders","echo"],"allowed_origins":["http://localhost"],
+ "max_body_bytes":65536,"max_arg_bytes":8192,"max_string_bytes":4096,"max_depth":32,
+ "redact_keys":["password","passwd","secret","token","api_key","apikey","authorization","private_key","credential"],
+ "extra_patterns":[],"upstream_timeout_ms":10000,"log_results":true,"max_logged_result_bytes":4096,"sync":true}

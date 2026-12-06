@@ -1,0 +1,16 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+/mcp-audit-proxy
+/demo
+
+# Logs and demo output (the demo request file stays)
+*.jsonl
+!samples/calls.jsonl
+*.broken-*
+demo-output.txt
